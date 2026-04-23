@@ -1,3 +1,24 @@
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+import { 
+    getAuth, 
+    createUserWithEmailAndPassword, 
+    signInWithEmailAndPassword, 
+    sendPasswordResetEmail 
+} from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAWrAk-DJ6w4w1oT4ldQF26cexvXJbtGhE",
+  authDomain: "dailyshop-85fd5.firebaseapp.com",
+  projectId: "dailyshop-85fd5",
+  storageBucket: "dailyshop-85fd5.firebasestorage.app",
+  messagingSenderId: "475624629092",
+  appId: "1:475624629092:web:32ae3102e7202cffb69071",
+  measurementId: "G-53N5X3KEXK"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
 // --- LOGIN FUNCTION (Sirf Message dikhayega) ---
 window.login = async function() {
     let email = document.getElementById("email").value;
